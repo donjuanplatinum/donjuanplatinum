@@ -1,9 +1,9 @@
 ![FSF](https://static.fsf.org/nosvn/associate/crm/7388063.png)
 
 I'm interested in `os kernel`, `free software`, `numerical computing`, `deep learning`,`algorithms` and `AI Infra`.
-## Contributions
+## Works
 * **GNU Hurd/GNU Mach**: wrote `loongarch64/*`; changed `bpf_impl.c`, `net_io.c`, `bpf.h`, `netfs.c`, `processor.c`, `sched.h`. `sched_prim.c`, `eventcount.c`, `ast.c`
-* **GNU Emacs**: changed `buffer.c`, `buffer-tests.el`, `process.c`, `process-tests.el`, `calc-stuff.el`, `calc-funcs.el`, `calc.el`, `calc-ext.el`, `clac-store.el`, `calc-tests.el`, `calc-mtx.el`, `configure.ac`, `sysdep.c`
+* **GNU Emacs**: changed `buffer.c`, `buffer-tests.el`, `process.c`, `process-tests.el`, `calc-stuff.el`, `calc-funcs.el`, `calc.el`, `calc-ext.el`, `clac-store.el`, `calc-tests.el`, `calc-mtx.el`, `configure.ac`, `sysdep.c`, `insdel.c`
 * **Linux Kernel**: changed `uniwill-acpi.c`
 * **Hugging Face Candle**: wrote `loss.rs`, `glm4/main.rs`, `codegeex4-9b/main.rs`
 * **Burn**: wrote `lbfgs.rs`, `kldiv.rs`; changed `adam.rs`, `adamw.rs`, `lp_loss.rs`, `mse.rs`, `cosine_embedding.rs`
