@@ -1,9 +1,3 @@
-- GNU Emacs AUTHORS
-- Linux Kernel Contributor
-- GNU Hurd/GNU Mach Contributor
-- Working on GNU Mach LoongArch64 port
-- FSF Member
-
 ![FSF](https://static.fsf.org/nosvn/associate/crm/7388063.png)
 
 I'm interested in `os kernel`, `free software`, `numerical computing`, `deep learning`,`algorithms` and `AI Infra`.
