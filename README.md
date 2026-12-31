@@ -1,6 +1,7 @@
 ![FSF](https://static.fsf.org/nosvn/associate/crm/7388063.png)
 
-I'm interested in `os kernel`, `free software`, `numerical computing`, `deep learning`,`algorithms` and `AI Infra`.
+- I'm an Artist.
+- I'm interested in `os kernel`, `free software`, `numerical computing`, `deep learning`,`algorithms` and `AI Infra`.
 ## Works
 * **GNU Hurd/GNU Mach**: wrote `loongarch64/*`; changed `bpf_impl.c`, `net_io.c`, `bpf.h`, `netfs.c`, `processor.c`, `sched.h`. `sched_prim.c`, `eventcount.c`, `ast.c`
 * **GNU Emacs**: changed `buffer.c`, `buffer-tests.el`, `process.c`, `process-tests.el`, `calc-stuff.el`, `calc-funcs.el`, `calc.el`, `calc-ext.el`, `clac-store.el`, `calc-tests.el`, `calc-mtx.el`, `configure.ac`, `sysdep.c`, `insdel.c`
